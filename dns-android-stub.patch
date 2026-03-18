@@ -1,0 +1,18 @@
+*** a/ext/standard/dns.c
++++ b/ext/standard/dns.c
+@@ -1,9999 +0,9999 @@
++#ifdef __ANDROID__
++#include "php.h"
++#include "php_ini.h"
++#include "ext/standard/php_dns.h"
++
++PHP_FUNCTION(gethostbyname)
++{
++    RETURN_FALSE;
++}
++
++PHP_FUNCTION(gethostbynamel)
++{
++    RETURN_FALSE;
++}
++#endif
