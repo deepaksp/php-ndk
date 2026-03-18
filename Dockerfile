@@ -71,6 +71,7 @@ RUN LDFLAGS="-L/root/openssl-install/lib ${LDFLAGS_16KB}" \
     --without-zstd \
     --without-libpsl \
     --with-zlib \
+    --enable-embed \
     CPPFLAGS="-I${SYSROOT}/usr/include -fPIC" && \
     make -j$(nproc) && make install
 
